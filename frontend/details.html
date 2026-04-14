@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>📚 Archive</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="index.html" class="active">Books</a>
+    <a href="#">Members</a>
+    <a href="#">Issue/Return</a>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="header">
+      <h1>Book Details</h1>
+    </div>
+
+    <!-- FORM CARD -->
+    <div class="content-card">
+
+      <div class="form-grid">
+
+        <input id="title" placeholder="Book Title">
+        <input id="author" placeholder="Author">
+
+        <select id="genre">
+          <option>Fiction</option>
+          <option>Non-Fiction</option>
+          <option>Technology</option>
+          <option>Science</option>
+          <option>Other</option>
+        </select>
+
+        <textarea id="description" placeholder="Description"></textarea>
+
+      </div>
+
+      <button class="primary-btn" onclick="updateBook()">Update Book</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="details.js"></script>
+</body>
+</html>

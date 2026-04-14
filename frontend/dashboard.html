@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>📚 Archive</h2>
+
+    <a href="dashboard.html" class="active">Dashboard</a>
+    <a href="index.html">Books</a>
+    <a href="#">Members</a>
+    <a href="#">Issue/Return</a>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="header">
+      <h1>Dashboard</h1>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+
+      <div class="stat-card">
+        <h2 id="totalBooks">0</h2>
+        <p>Total Books</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="recentBooks">0</h2>
+        <p>Recently Added</p>
+      </div>
+
+    </div>
+
+    <!-- Genre Section -->
+    <div class="content-card">
+
+      <h2>📚 Books by Genre</h2>
+
+      <div id="genreStats" class="genre-grid"></div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

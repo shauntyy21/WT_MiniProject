@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Library System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>📚 Archive</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="index.html" class="active">Books</a>
+    
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Books Management</h1>
+      <button onclick="showForm()">+ Add Book</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="Search books..." oninput="searchBooks()">
+
+<div class="content-card">
+
+  <div class="table-header">
+    <input type="text" id="search" placeholder="🔍 Search by title, author..." oninput="searchBooks()">
+    
+    <div class="filters">
+      <button onclick="setGenre('All')">All Categories</button>
+<button class="filter-btn active" onclick="setGenre('All', this)">All Categories</button>
+<button class="filter-btn" onclick="setGenre('Fiction', this)">Fiction</button>
+<button class="filter-btn" onclick="setGenre('Nonfiction', this)">Nonfiction</button>
+<button class="filter-btn" onclick="setGenre('Technology', this)">Technology</button>
+<button class="filter-btn" onclick="setGenre('Science', this)">Science</button>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Book Details</th>
+        <th>Author</th>
+        <th>Category</th>
+        <th>Status</th>
+        <th></th>
+      </tr>
+    </thead>
+
+    <tbody id="bookList"></tbody>
+  </table>
+
+</div>
+
+<!-- Add Book Modal -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+
+    <h2>Add Book</h2>
+
+    <input id="title" placeholder="Title">
+    <input id="author" placeholder="Author">
+
+    <select id="genre">
+      <option>Fiction</option>
+      <option>Non-Fiction</option>
+      <option>Technology</option>
+      <option>Science</option>
+      <option>Other</option>
+    </select>
+
+    <textarea id="description" placeholder="Description"></textarea>
+
+    <button onclick="addBook()">Add</button>
+    <button onclick="closeForm()">Cancel</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

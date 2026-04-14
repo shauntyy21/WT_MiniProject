@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1776173783182,
+    "title": "To Kill a Mockingbird        ",
+    "author": "Harper Lee    ",
+    "genre": "Fiction",
+    "description": "A powerful story about racial injustice and moral growth in the American South, told through the eyes of a young girl, Scout Finch."
+  },
+  {
+    "id": 1776173813546,
+    "title": "The Girl with the Dragon Tattoo        ",
+    "author": " Stieg Larsson    ",
+    "genre": "Fiction",
+    "description": "A gripping investigation involving a journalist and a hacker uncovering dark secrets of a wealthy family.h."
+  },
+  {
+    "id": 1776173934840,
+    "title": "Harry Potter and the Sorcerer’s Stone",
+    "author": "J. K. Rowling",
+    "genre": "Fiction",
+    "description": "The beginning of a magical journey where a young boy discovers he is a wizard and attends Hogwarts School."
+  },
+  {
+    "id": 1776173966172,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Non-Fiction",
+    "description": "The beginning of a magical journey where a young boy discovers he is a wizard anA practical guide to building good habits and breaking bad ones through small, consistent changes."
+  },
+  {
+    "id": 1776173994296,
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "genre": "Technology",
+    "description": "A detailed biography of Apple’s co-founder, exploring his innovation, personality, and impact on technology."
+  },
+  {
+    "id": 1776174029383,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "genre": "Fiction",
+    "description": "Explains how humans think using two systems—fast intuitive thinking and slow logical reasoning"
+  },
+  {
+    "id": 1776174086338,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "description": "Explains how humans think using two systems—fast intuitive thinkinExplains complex concepts like black holes, time, and the universe in a way that non-scientists can understand."
+  },
+  {
+    "id": 1776174113562,
+    "title": "Astrophysics for People in a Hurry",
+    "author": "Neil deGrasse Tyson",
+    "genre": "Science",
+    "description": "Explains how humans think using two systems—fast intuitive thinkinExplains complex concepts like black holes, time, and the universe in a way that noA quick and engaging introduction to the universe, covering big ideas in short, easy-to-read chapters."
+  },
+  {
+    "id": 1776178987424,
+    "title": "The Gene: An Intimate History",
+    "author": "Siddhartha Mukherjee",
+    "genre": "Science",
+    "description": "Explains the history and future of genetics, including how genes shape our identity and health."
+  }
+]
